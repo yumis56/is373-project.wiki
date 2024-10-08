@@ -18,6 +18,8 @@ Implement user registration and login system.
 
 **Acceptance Criteria**:
 - The registration form must include fields for email, password, confirm password, first name, and last name
+  - **Names** must be valid format
+    - Char minimum?
   - **Email** must have valid format
     - Email must not already be used
   - **Password** must have valid format
