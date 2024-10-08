@@ -22,8 +22,10 @@ Implement user registration and login system.
     - Char minimum?
   - **Email** must have valid format
     - Email must not already be used
+    - If email is already in use, send an error message
   - **Password** must have valid format
-    - Char type, length, etc.
+    - Char type, length, special characters, etc.
+    - If the password doesn't meet the requirements, send error message and prompt user to change their password
     - Password confirmation field
       - 'Passwords do not match' field
   - **Success/Fail Message**
