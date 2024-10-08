@@ -17,6 +17,14 @@ Implement user registration and login system.
 **so that** I can access the platform's features.
 
 **Acceptance Criteria**:
+- The registration form must include fields for email, password, confirm password, first name, and last name
+  - **Email** must have valid format
+    - Email must not already be used
+  - **Password** must have valid format
+    - Char type, length, etc.
+    - Password confirmation field
+      - 'Passwords do not match' field
+  - **Success/Fail Message**
 
 ### User Story 2: User Login
 **As a** registered user,
