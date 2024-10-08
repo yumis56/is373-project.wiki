@@ -34,3 +34,11 @@ Implement user registration and login system.
 **so that** I can access my personalized dashboard.
 
 **Acceptance Criteria**:
+- **Email** and **password** field
+  - error message 'Invalid email or password' if any is incorrect
+  - protect against brute force attack with attempt limit cooldown
+- 'Forgot Password?' prompt
+  - send email as long as format valid, security reasons do not check for existence
+- Proper redirect
+  - **success/fail message**
+- Account session must be persistent until log-out
