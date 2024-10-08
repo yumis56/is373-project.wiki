@@ -11,6 +11,9 @@ Implement user registration and login system.
 ### User Story 1: User Registration
 **As a** new user,
 **I want to** register for an account,
-**So that** I can access the platform's features.
+**so that** I can access the platform's features.
 
 ### User Story 2: User Login
+**As a** registered user,
+**I want** to log in to my account,
+**so that** I can access my personalized dashboard.
