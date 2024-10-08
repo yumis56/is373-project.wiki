@@ -15,5 +15,5 @@ Implement user registration and login system.
 
 ### User Story 2: User Login
 **As a** registered user,
-**I want** to log in to my account,
+**I want to** log in to my account,
 **so that** I can access my personalized dashboard.
