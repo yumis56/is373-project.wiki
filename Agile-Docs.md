@@ -5,6 +5,7 @@ Implement user registration and login system.
 - This initiative aims to enhance user experience by implementing user registration and login through a secure and efficient authentication system.
 
 ## Epic
+1. Create a system that allows a user to create an account on our platform by providing an email and creating a password. 
 
 ## User Stories
 
