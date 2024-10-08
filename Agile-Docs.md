@@ -1,6 +1,8 @@
 # User Registration and Login
 
 ## Initiative
+Implement user registration and login system.
+- This initiative aims to enhance user experience by implementing user registration and login through a secure and efficient authentication system.
 
 ## Epic
 
