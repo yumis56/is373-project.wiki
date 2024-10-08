@@ -16,7 +16,11 @@ Implement user registration and login system.
 **I want to** register for an account,
 **so that** I can access the platform's features.
 
+**Acceptance Criteria**:
+
 ### User Story 2: User Login
 **As a** registered user,
 **I want to** log in to my account,
 **so that** I can access my personalized dashboard.
+
+**Acceptance Criteria**:
