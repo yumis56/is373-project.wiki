@@ -7,7 +7,7 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 1. As a user, I want to create an account on the platform by providing my email and a password.
 2. I want the system to validate my information and guide me if I enter something incorrectly so that I can fix any mistakes easily.
 
-### User Story
+### User Story 1
 **As a** new user,
 **I want to** register for an account,
 **so that** I can access the platform's features.
@@ -26,12 +26,18 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
       - 'Passwords do not match' field
   - **Success/Fail Message**
 
+### User Story 2
+**Acceptance Criteria**:
+
+### User Story 3
+**Acceptance Criteria**:
+
 ---
 
 ## Epic - Login
 1. I want the system to validate my registered information so I am able to login and access the platform
 
-### User Story
+### User Story 1
 **As a** registered user,
 **I want to** log in to my account,
 **so that** I can access my personalized dashboard.
@@ -45,3 +51,10 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 - Proper redirect
   - **success/fail message**
 - Account session must be persistent until log-out
+
+
+### User Story 2
+**Acceptance Criteria**:
+
+### User Story 3
+**Acceptance Criteria**:
