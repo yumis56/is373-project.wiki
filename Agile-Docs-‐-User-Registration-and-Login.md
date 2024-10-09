@@ -43,15 +43,13 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 **so that** I can access my account.
 
 **Acceptance Criteria**:
-- **Email** and **password** field
-  - error message 'Invalid email or password' if any is incorrect
-  - protect against brute force attack with attempt limit cooldown
-- 'Forgot Password?' prompt
-  - send email as long as format valid, security reasons do not check for existence
-- Proper redirect
-  - **success/fail message**
-- Account session must be persistent until log-out
-
+- Email and Password field
+  - Check for proper format
+  - Display error message 'Invalid email or password' if either is incorrect
+- Success/fail message
+- Prevent brute-force by including time out after 3 failed attempts
+- Proper redirect upon success
+- Account session must be persistent until log out
 
 ### User Story 2
 **As a** registered user,
