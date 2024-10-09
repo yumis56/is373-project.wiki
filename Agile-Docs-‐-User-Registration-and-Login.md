@@ -39,8 +39,8 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ### User Story 1
 **As a** registered user,
-**I want to** log in to my account,
-**so that** I can access my personalized dashboard.
+**I want to** log in using my email and password,
+**so that** I can access my account.
 
 **Acceptance Criteria**:
 - **Email** and **password** field
@@ -54,7 +54,9 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 
 ### User Story 2
+**As a** registered user,
+**I want to** recover my account login information,
+**so that** I can regain access to my account.
+
 **Acceptance Criteria**:
 
-### User Story 3
-**Acceptance Criteria**:
