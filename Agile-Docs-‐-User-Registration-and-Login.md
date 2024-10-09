@@ -3,6 +3,8 @@
 ## Initiative
 As a user, I want to enhance my experience by adding a secure and efficient authentication system that allows me to register and login easily.
 
+***
+
 ## Epic - User Registration
 1. As a user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
 
@@ -26,13 +28,40 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
       - 'Passwords do not match' field
   - **Success/Fail Message**
 
-### User Story 2
+### User Story 1
+**As a** new user,
+**I want to** input my email address,
+**so that** I can create an account with a unique ID.
+
 **Acceptance Criteria**:
+- Field to input email
+  - Placeholder shows proper email format example ('example@email.com')
+  - Must validate proper format (e.g. contains a domain)
+  - Display error message for improper format
+- Display error message for pre-existing email address
+- Proper indication for acceptable email (e.g. a checkmark next to field)
+
+### User Story 2
+**As a** new user,
+**I want to** create a password,
+**so that** I can secure my account access.
+
+**Acceptance Criteria**:
+- Field for password
+  - Validate proper format
+  - minimum 8 characters long
+  - Display error message for unacceptable password
+- Confirmation field to double-check password
+- Proper indication for acceptable password (e.g. a checkmark next to field)
 
 ### User Story 3
+**As a** new user,
+**I want to** a,
+**so that** b.
+
 **Acceptance Criteria**:
 
----
+***
 
 ## Epic - Login
 1. I want the system to validate my registered information so I am able to login and access the platform
