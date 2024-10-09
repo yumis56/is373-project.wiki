@@ -30,7 +30,6 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ## Epic - Registered User / Login
 1. I want the system to validate my registered information so I am able to login and access the platform
-2. I want to be able to find the right page/guide
 
 ### User Story - Login
 **As a** registered user,
@@ -46,16 +45,3 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 - Proper redirect
   - **success/fail message**
 - Account session must be persistent until log-out
-
-### User Story - Find Guide
-**As a** registered user,
-**I want to** find an a guide on Docker
-**so that** I learn and find additional resources.
-
-**Acceptance Criteria**:
-- Readme includes link
-- Readme link redirects to correct document
-- Document plaintext title is "About Docker"
-- Section includes "Set Up Docker"
-- Images are visible
-- Links are not broken
