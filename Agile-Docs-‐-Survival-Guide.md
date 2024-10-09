@@ -8,6 +8,8 @@ As a student, I want to be able to have a guide to learn about the Linux operati
 ### User Story 2
 **Acceptance Criteria**:
 
+***
+
 ## Epic 2
 ### User Story 1
 **Acceptance Criteria**:
@@ -15,15 +17,14 @@ As a student, I want to be able to have a guide to learn about the Linux operati
 ### User Story 2
 **Acceptance Criteria**:
 
+***
+
 ## Epic 3
 ### User Story 1
 **Acceptance Criteria**:
 
-### User Story 2
-**Acceptance Criteria**:
 
-
-### User Story - Find Guide
+### User Story 2 - Find Guide
 **As a** registered user,
 **I want to** find an a guide on Docker
 **so that** I learn and find additional resources.
