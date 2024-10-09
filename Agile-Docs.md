@@ -3,7 +3,7 @@
 ## Initiative
 As a user, I want to enhance my experience by adding a secure and efficient authentication system that allows me to register and login easily.
 
-## Epic - User Registration
+## Epic - New User / User Registration
 1. As a user, I want to create an account on the platform by providing my email and a password.
 2. I want the system to validate my information and guide me if I enter something incorrectly so that I can fix any mistakes easily.
 
@@ -28,10 +28,11 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ---
 
-## Epic - Login
+## Epic - Registered User / Login
 1. I want the system to validate my registered information so I am able to login and access the platform
+2. I want to be able to find the right page/guide
 
-### User Story
+### User Story - Login
 **As a** registered user,
 **I want to** log in to my account,
 **so that** I can access my personalized dashboard.
@@ -45,3 +46,16 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 - Proper redirect
   - **success/fail message**
 - Account session must be persistent until log-out
+
+### User Story - Find Guide
+**As a** registered user,
+**I want to** find an a guide on Docker
+**so that** I learn and find additional resources.
+
+**Acceptance Criteria**:
+- Readme includes link
+- Readme link redirects to correct document
+- Document plaintext title is "About Docker"
+- Section includes "Set Up Docker"
+- Images are visible
+- Links are not broken
