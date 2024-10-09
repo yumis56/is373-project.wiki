@@ -1,4 +1,5 @@
-#Initiative
+## Initiative
+As a student, I want to be able to have a guide to learn about the Linux operating system and WSL2, as well as the foundation of computing and software engineering. 
 
 ## Epic 1
 ### User Story 1
