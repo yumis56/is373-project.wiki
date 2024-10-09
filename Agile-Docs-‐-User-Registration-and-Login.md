@@ -58,4 +58,16 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 **so that** I can regain access to my account.
 
 **Acceptance Criteria**:
-
+- "Forgot Password?" prompt is accessible to users
+- Input email field is available
+  - should check for format, not verify existence
+- Confirmation message for email acceptance
+  - regardless of if email exists
+- Email should include proper link to reset password
+- Field to enter new password
+- Confirmation field for password
+- Proper error messages displayed if relevant
+  - Length, special characters
+- Success message upon successful reset
+- Proper redirect to login page, so that user may log in with their new password
+  - DO NOT auto-log-in
