@@ -14,7 +14,8 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 **Acceptance Criteria**:
 - The registration form must include fields for email, password, confirm password, first name, and last name
   - **Names** must be valid format
-    - Char minimum?
+    - The first and last names must be at least one character 
+    - Send error messages if the field is not filled out
   - **Email** must have valid format
     - Email must not already be used
     - If email is already in use, send an error message
