@@ -5,10 +5,21 @@ As a student, I want a guide to learn about the Linux operating system and WSL2 
 As a student, I want to learn about the basics of computing such as kernels, containerization, and virtualization
 
 ### User Story 1
+As a student user, I want to learn about the basic components of computers and how they work
+
 **Acceptance Criteria**:
+- Readme includes information about essential computer parts 
+- Document title is "About Computing"
+- Readme includes resource links for further research
+- Links are not broken 
 
 ### User Story 2
+As a student user, I want to learn about kernels and how they are essential to computing
+
 **Acceptance Criteria**:
+- Readme includes information about kernels and applications 
+- 
+
 
 ***
 
