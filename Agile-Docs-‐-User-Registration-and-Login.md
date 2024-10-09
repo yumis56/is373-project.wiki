@@ -56,10 +56,14 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ### User Story 3
 **As a** new user,
-**I want to** a,
-**so that** b.
+**I want to** accept terms and conditions,
+**so that** I can proceed with my registration.
 
 **Acceptance Criteria**:
+- Checkbox must be present to accept terms and conditions
+- Registration button should be disabled until checkbox is checked
+- Link to terms and conditions is accessible and functional
+  - link must open new tab, rather than redirecting current page
 
 ***
 
