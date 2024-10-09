@@ -9,6 +9,7 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 
 ## Epic - Login
+1. I want the system to validate my registered information so I am able to login and access the platform
 
 
 ## User Stories
