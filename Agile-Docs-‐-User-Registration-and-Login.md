@@ -54,7 +54,7 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ### User Story 2
 **As a** registered user,
-**I want to** recover my account login information,
+**I want to** reset my password,
 **so that** I can regain access to my account.
 
 **Acceptance Criteria**:
