@@ -70,4 +70,4 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
   - Length, special characters
 - Success message upon successful reset
 - Proper redirect to login page, so that user may log in with their new password
-  - DO NOT auto-log-in
+  - DO NOT redirect to authenticated page until user logs in again with their new password
