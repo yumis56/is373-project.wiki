@@ -3,10 +3,13 @@
 ## Initiative
 As a user, I want to enhance my experience by adding a secure and efficient authentication system that allows me to register and login easily.
 
-## Epic
+## Epic - User Registration
 1. Create a system that allows users to create an account on the platform by providing an email and a password.
 2. Include functionality in the user registration to validate the users' input and handle invalid inputs
 3. Create a system that allows users to log in to the platform by using an authentication method
+
+## Epic - Login
+
 
 ## User Stories
 
