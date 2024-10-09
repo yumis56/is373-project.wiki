@@ -3,7 +3,7 @@
 ## Initiative
 As a user, I want to enhance my experience by adding a secure and efficient authentication system that allows me to register and login easily.
 
-## Epic - New User / User Registration
+## Epic - User Registration
 1. As a user, I want to create an account on the platform by providing my email and a password.
 2. I want the system to validate my information and guide me if I enter something incorrectly so that I can fix any mistakes easily.
 
@@ -28,10 +28,10 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ---
 
-## Epic - Registered User / Login
+## Epic - Login
 1. I want the system to validate my registered information so I am able to login and access the platform
 
-### User Story - Login
+### User Story
 **As a** registered user,
 **I want to** log in to my account,
 **so that** I can access my personalized dashboard.
