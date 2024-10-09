@@ -4,8 +4,7 @@
 As a user, I want to enhance my experience by adding a secure and efficient authentication system that allows me to register and login easily.
 
 ## Epic - User Registration
-1. As a user, I want to create an account on the platform by providing my email and a password.
-2. I want the system to validate my information and guide me if I enter something incorrectly so that I can fix any mistakes easily.
+1. As a user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
 
 ### User Story 1
 **As a** new user,
