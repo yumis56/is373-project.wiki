@@ -43,8 +43,8 @@ As a student user, I want to learn about kernels and how they are essential to c
 **so that** I learn and find additional resources.
 
 **Acceptance Criteria**:
-- Readme includes link
-- Readme link redirects to correct document
+- Page includes link "About Docker"
+- Link redirects to correct document
 - Document plaintext title is "About Docker"
 - Section includes "Set Up Docker"
 - Images are visible
