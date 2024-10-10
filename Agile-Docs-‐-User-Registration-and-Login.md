@@ -6,7 +6,7 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 ***
 
 ## Epic - User Registration
-1. As a user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
+1. As a new user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
 
 ### User Story 1
 **As a** new user,
@@ -68,7 +68,7 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 ***
 
 ## Epic - Login
-1. I want the system to validate my registered information so I am able to login and access the platform
+1. As a registered user, I want the system to validate my registered information so I am able to login and access the platform
 
 ### User Story 1
 **As a** registered user,
