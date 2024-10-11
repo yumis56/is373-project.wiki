@@ -1,8 +1,8 @@
 ## Initiative
-As a student, I want a guide to learn about the Linux operating system and WSL2 along with the foundation of computing and software engineering. 
+As a student, I want a guide to learn about the Linux operating system, WSL2, the foundation of computing and software engineering. 
 
 ## Epic 1
-As a student, I want to learn about the basics of computing such as kernels, containerization, and virtualization
+As a student, I want to learn about the basics of computers including the essential computer parts and what they do, kernels, and virtualization
 
 ### User Story 1
 As a student user, I want to learn about the basic components of computers and how they work
@@ -14,11 +14,13 @@ As a student user, I want to learn about the basic components of computers and h
 - Links are not broken 
 
 ### User Story 2
-As a student user, I want to learn about kernels and how they are essential to computing
+As a student user, I want to learn about kernels to understand how an operating systems manages hardware and software
 
 **Acceptance Criteria**:
-- Readme includes information about kernels and applications 
-- 
+- Page includes information about kernels in labelled sections
+- Page includes an image of a kernel with the hardware and application so the reader gets a visualization of a kernel
+- Page includes links for the listed information that redirect reader 
+- Links to information are not broken 
 
 
 ***
