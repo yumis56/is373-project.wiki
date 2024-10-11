@@ -50,9 +50,24 @@ As a student user, I want a tutorial on how to install WSL2 so that I can use th
 As a student user, I want a tutorial on how to install Git and how to set up a Github account
 
 **Acceptance Criteria**:
+- Document title is "git-github"
+- The plaintext title is "About Git & Github"
+- There is an image of the Git icon
+- There is an image of the Github logo
+- All images are visible 
+- There are labelled sections for the steps of Git installation and Github account creation
+- No broken links
+
 
 ### User Story 3
+As a student, I want to install Virtual Box to have my own Ubuntu virtual machine
+
 **Acceptance Criteria**:
+- The document title is "setup-ubuntu"
+- The page has a section for setting up Virtual Box 
+- All images are visible 
+- All links are functional 
+- All sections for instructions are clearly labeled and numbered
 
 ***
 
