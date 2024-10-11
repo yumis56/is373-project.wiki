@@ -1,4 +1,4 @@
-# Persona: Alex
+# Name: Alex
 
 ## Background
 Alex enjoys technology and has used Windows and macOS but is now curious about Linux. They've heard about WSL2, which lets you run Linux on Windows, and think it's a good way to start learning without fully switching.
