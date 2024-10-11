@@ -22,14 +22,25 @@ As a student user, I want to learn about kernels to understand how an operating 
 - Page includes links for the listed information that redirect reader 
 - Links to information are not broken 
 
+### User Story 3
+As a student user, I want to learn about virtualization so that I can utilize it in future projects
+
+**Acceptance Criteria**:
+- 
+
 
 ***
 
 ## Epic 2
+As a student new to Linux and WSL2, I want a tutorial on installing Linux, WSL2, Git, and Github, as well as it's purpose so I can use the OS systems and programs on my device. 
+ 
 ### User Story 1
 **Acceptance Criteria**:
 
 ### User Story 2
+**Acceptance Criteria**:
+
+### User Story 3
 **Acceptance Criteria**:
 
 ***
