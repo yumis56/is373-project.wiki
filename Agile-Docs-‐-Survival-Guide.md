@@ -35,12 +35,20 @@ As a student user, I want to learn about virtualization so that I can utilize it
 ***
 
 ## Epic 2
-As a student new to Linux and WSL2, I want a tutorial on installing Linux, WSL2, Git, and Github, as well as its purpose so I can use the OS systems and programs on my device. 
+As a student new to Linux and WSL2, I want articles explaining WSL2 for Ubuntu, Git and Github, and Virtual Box, as well as tutorials on installing the items onto my device. 
  
 ### User Story 1
+As a student user, I want a tutorial on how to install WSL2 so that I can use the OS system. 
 **Acceptance Criteria**:
+- Page is titled "Setup Ubuntu"
+- Images are visible 
+- Steps for installation are in the correct order
+- Any links are not broken
+
 
 ### User Story 2
+As a student user, I want a tutorial on how to install Git and how to set up a Github account
+
 **Acceptance Criteria**:
 
 ### User Story 3
