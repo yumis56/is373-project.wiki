@@ -26,13 +26,16 @@ As a student user, I want to learn about kernels to understand how an operating 
 As a student user, I want to learn about virtualization so that I can utilize it in future projects
 
 **Acceptance Criteria**:
-- 
+- Page or section title is "About Virtualization"
+- Page includes information about virtualization in labeled sections
+- Any images on the page are visible and clear
+- Links to outside sources are not broken 
 
 
 ***
 
 ## Epic 2
-As a student new to Linux and WSL2, I want a tutorial on installing Linux, WSL2, Git, and Github, as well as it's purpose so I can use the OS systems and programs on my device. 
+As a student new to Linux and WSL2, I want a tutorial on installing Linux, WSL2, Git, and Github, as well as its purpose so I can use the OS systems and programs on my device. 
  
 ### User Story 1
 **Acceptance Criteria**:
