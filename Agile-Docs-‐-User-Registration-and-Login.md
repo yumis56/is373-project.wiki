@@ -5,28 +5,8 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ***
 
-## Epic - User Registration
-1. As a new user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
-
-### User Story 1
-**As a** new user,
-**I want to** register for an account,
-**so that** I can access the platform's features.
-
-**Acceptance Criteria**:
-- The registration form must include fields for email, password, confirm password, first name, and last name
-  - **Names** must be valid format
-    - The first and last names must be at least one character 
-    - Send error messages if the field is not filled out
-  - **Email** must have valid format
-    - Email must not already be used
-    - If email is already in use, send an error message
-  - **Password** must have valid format
-    - Char type, length, special characters, etc.
-    - If the password doesn't meet the requirements, send error message and prompt user to change their password
-    - Password confirmation field
-      - 'Passwords do not match' field
-  - **Success/Fail Message**
+## Epic 1 - User Registration
+As a new user, I want to create an account on the platform by providing my personal information, and having my information validated and corrected by the system. 
 
 ### User Story 1
 **As a** new user,
@@ -67,8 +47,8 @@ As a user, I want to enhance my experience by adding a secure and efficient auth
 
 ***
 
-## Epic - Login
-1. As a registered user, I want the system to validate my registered information so I am able to login and access the platform
+## Epic 2 - Login
+As a registered user, I want the system to validate my registered information so I am able to login and access the platform
 
 ### User Story 1
 **As a** registered user,
