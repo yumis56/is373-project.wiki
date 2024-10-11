@@ -33,12 +33,23 @@ As a student user, I want to learn about kernels and how they are essential to c
 ***
 
 ## Epic 3
+- As a student, I want to learn more about Containerization and Software Development Practices
+
 ### User Story 1
+**As a** student,
+**I want to** I want to learn about the 12-Factor App methodology
+**so that** I can have a better understanding of scalable and maintainable applications.
+
 **Acceptance Criteria**:
+- Page includes link "About the Twelve Factor App"
+- Link redirects to correct document
+- Document plaintext title is "About the Twelve Factor App"
+- Images are visible
+- Links are not broken
+- guide should contain clearly labeled sections
 
-
-### User Story 2 - Find Guide
-**As a** registered user,
+### User Story 2
+**As a** student,
 **I want to** find an a guide on Docker
 **so that** I learn and find additional resources.
 
@@ -49,3 +60,6 @@ As a student user, I want to learn about kernels and how they are essential to c
 - Section includes "Set Up Docker"
 - Images are visible
 - Links are not broken
+- Post must provide an overview of Docker
+  - Should include sections for installation instructions (check header texts)
+
