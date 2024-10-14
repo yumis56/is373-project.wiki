@@ -1,0 +1,7 @@
+- [Initiative + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/15)
+- [Epic 1 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/16)
+- [Epic 1: User Story 1 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/17)
+- [Epic 1: User Story 2 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/18)
+- [Epic 2 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/19)
+- [Epic 2: User Story 1 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/20)
+- [Epic 2: User Story 2 + Acceptance Criteria](https://github.com/yumis56/is373-project/issues/21)
