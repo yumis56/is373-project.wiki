@@ -14,12 +14,12 @@ As a student user, I want to learn about the basic components of computers and h
 - Links are not broken 
 
 ### User Story 2
-As a student user, I want to learn about kernels to understand how an operating systems manages hardware and software
+As a student user, I want to learn about kernels to understand how an operating system manages hardware and software
 
 **Acceptance Criteria**:
-- Page includes information about kernels in labelled sections
+- Page includes information about kernels in labeled sections
 - Page includes an image of a kernel with the hardware and application so the reader gets a visualization of a kernel
-- Page includes links for the listed information that redirect reader 
+- Page includes links for the listed information that redirect the reader 
 - Links to information are not broken 
 
 ### User Story 3
@@ -50,12 +50,12 @@ As a student user, I want a tutorial on how to install WSL2 so that I can use th
 As a student user, I want a tutorial on how to install Git and how to set up a Github account
 
 **Acceptance Criteria**:
-- Document title is "git-github"
+- The document title is "git-github"
 - The plaintext title is "About Git & Github"
 - There is an image of the Git icon
-- There is an image of the Github logo
+- There is an image of the GitHub logo
 - All images are visible 
-- There are labelled sections for the steps of Git installation and Github account creation
+- There are labeled sections for the steps of Git installation and Github account creation
 - No broken links
 
 
@@ -76,29 +76,29 @@ As a student, I want to install Virtual Box to have my own Ubuntu virtual machin
 
 ### User Story 1
 **As a** student,
-**I want to** I want to learn about the 12-Factor App methodology
-**so that** I can have a better understanding of scalable and maintainable applications.
+**I want to** learn about the 12-Factor App methodology
+**so that** I can better understand scalable and maintainable applications.
 
 **Acceptance Criteria**:
-- Page includes link "About the Twelve Factor App"
-- Link redirects to correct document
-- Document plaintext title is "About the Twelve Factor App"
+- Page includes a link to "About the Twelve-Factor App"
+- The link redirects to the correct document
+- The document plaintext title is "About the Twelve-Factor App"
 - Images are visible
 - Links are not broken
 - guide should contain clearly labeled sections
 
 ### User Story 2
 **As a** student,
-**I want to** find an a guide on Docker
+**I want to** find a guide on Docker
 **so that** I learn and find additional resources.
 
 **Acceptance Criteria**:
-- Page includes link "About Docker"
-- Link redirects to correct document
-- Document plaintext title is "About Docker"
+- Page includes a link to "About Docker"
+- The link redirects to the correct document
+- The document plaintext title is "About Docker"
 - Section includes "Set Up Docker"
 - Images are visible
 - Links are not broken
 - Post must provide an overview of Docker
-  - Should include sections for installation instructions (check header texts)
+- Should include sections for installation instructions (check header texts)
 
