@@ -9,7 +9,7 @@ As a student user, I want to learn about the basic components of computers and h
 
 **Acceptance Criteria**:
 - Readme includes information about essential computer parts 
-- Document title is "About Computing"
+- The document title is "About Computing"
 - Readme includes resource links for further research
 - Links are not broken 
 
