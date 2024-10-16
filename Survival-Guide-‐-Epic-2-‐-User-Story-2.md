@@ -15,7 +15,7 @@ https://github.com/yumis56/is373-project/issues/21
   - Link should be labeled "About Docker"
   - Link should successfully redirect to correct post
 - Verify page has heading for the title
-  - The page must have a main heading (<h1>) with the text "About Docker"
+  - The page must have a main heading (h1) with the text "About Docker"
   - Heading must be visible
 - Verify content
   - Verify subheadings
