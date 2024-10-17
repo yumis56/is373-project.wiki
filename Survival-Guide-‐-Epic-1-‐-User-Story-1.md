@@ -2,7 +2,7 @@ https://github.com/yumis56/is373-project/issues/17
 
 //TODO
 
-# Epic 1
+# User Story 1
 
 As a student user, I want to learn about the basic components of computers and how they work
 
