@@ -3,11 +3,11 @@ https://github.com/yumis56/is373-project/issues/18
 //TODO
 
 # User Story 2
-As a student user, I want to learn about kernels to understand how an operating system manages hardware and software
+As a student user, I want to learn about virtualization and containerization so that I can utilize it in future projects
 
 ## Acceptance Criteria:
 
-* Page includes information about kernels in labeled sections
-* Page includes an image of a kernel with the hardware and application so the reader gets a visualization of a kernel
-* Page includes links for the listed information that redirect the reader
-* Links to information are not broken
+* Page or section title is "About Virtualization and Containerization"
+* Page includes information about virtualization and containerization in labeled sections
+* Any images on the page are visible and clear
+* Links to outside sources are not broken
