@@ -1,7 +1,9 @@
 # Name: Alex
 
 ## Background
-Alex enjoys technology and has used Windows and macOS but is now curious about Linux. They've heard about WSL2, which lets you run Linux on Windows, and think it's a good way to start learning without fully switching.
+Education: Undergraduate Student studying computer technology
+Interests: Coding, Gaming
+Background in Computing: Uses Windows and macOS but is now curious about Linux. They've heard about WSL2, which lets you run Linux on Windows, and think it's a good way to start learning without fully switching.
 
 ## Goals
 1. **Learn Linux**: Alex wants to understand how Linux works, use the command line, and manage files and programs.
@@ -13,7 +15,7 @@ Alex enjoys technology and has used Windows and macOS but is now curious about L
 4. **Learn Programming**: They also want to learn basic programming, use Git, and possibly work on open-source projects.
 
 ## Learning Style
-Alex likes learning by doing. They enjoy figuring things out step-by-step and prefer hands-on tasks and projects.
+Alex likes learning by doing (kinesthetic). They enjoy figuring things out step-by-step and prefer hands-on tasks and projects.
 
 ## Next Steps for Alex
 - **Set up WSL2**: Install and explore Linux through WSL2.
