@@ -1,10 +1,10 @@
-Considering Alex's want to explore Linux and understand computing, the most important service to offer to Alex would be a platform that focuses on
+Considering Alex's want to explore Linux and understand computing, the most important service to offer to Alex would be a platform that focuses on:
 - Helping the user install WSL2 to access Linux
 - Explaining the Linux OS
 - Breaking down the basics of computing 
 - Introducing the user to Git and Github
 
-# Evaluating the Features/Services
+# Evaluating the Features/Services for Persona Goals
 
 ## 1. Helping the user install WSL2 to access Linux
 
@@ -38,7 +38,37 @@ Difficulty: Medium
 Value for User: High
 - Is one of the user's main goals and will help them in future coding projects 
 
-## 5. Having a secure login system
+# Evaluating the Features/Services for Login/Registration
 
-Difficulty: Medium 
+## 1. Creating an account with email and password validation
+
+Difficulty: Medium
+- There needs to be validation tests to check for existing emails, correct password input, and for the email and password fields to have the correct input (following character guidelines). Need to display error messages for mistakes, and indications for acceptable inputs.
+
+Value for User: High
+- Ensures that the user will have a unique account ID, and will log in in the future with their email and password. 
+
+## 2. Logging in with account information
+
+Difficulty: Medium-High
+- There should be a safeguard to prevent a user from entering incorrect information more than three times. Log in test has to check with the user database so that the user's ID, email, and password exist and are correct with previously entered data. 
+
+Value for User: High
+- Ensures that only the specific user will be able to access their account
+
+## 3. Resetting the password
+
+Difficulty: Medium
+- The reset password link needs to check that the user's email and ID exists, and sends a link to the user so they can create a new password. The password needs to be validated against the password criteria. The database needs to be updated so the user can login with their new password immediately
+
+Value for User: High
+- The user can forget their password and not worry about losing access to their account
+
+## Most Useful/Valuable Features:
+- Explaining the Linux OS
+- Steps on installing WSL2
+- Creating an account with email and password
+
+
+
 
