@@ -1,9 +1,11 @@
 # Name: Alex
 
 ## Background
-Education: Undergraduate Student studying computer technology
-Interests: Coding, Gaming
-Background in Computing: Uses Windows and macOS but is now curious about Linux. They've heard about WSL2, which lets you run Linux on Windows, and think it's a good way to start learning without fully switching.
+**Education**: Undergraduate Student studying computer technology
+
+**Interests**: Coding, Gaming
+
+**Background in Computing**: Uses Windows and macOS but is now curious about Linux. Has a surface-level understanding of computing concepts. Hasn't used Git/GitHub. 
 
 ## Goals
 1. **Learn Linux**: Alex wants to understand how Linux works, use the command line, and manage files and programs.
